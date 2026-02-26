@@ -6,6 +6,22 @@ Press a button on your browser, trigger a keyboard shortcut on your desktop. Wor
 
 ---
 
+## Screenshots
+
+**Dashboard** — drag-and-drop button editor with system key library and hotkey recorder
+
+![Dashboard](images/dashboard.png)
+
+**Hub UI** — mobile-optimized button grid served directly by the hub, works on any browser
+
+![Hub UI](images/hub.png)
+
+**Listener** — system tray desktop app, shows connection status and activity log
+
+<img src="images/listener.png" width="380" alt="Listener" />
+
+---
+
 ## How it works
 
 ```
